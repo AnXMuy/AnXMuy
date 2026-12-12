@@ -1,20 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
   <title id="title">Andrew Jiang — Audio-Visual Intelligence</title>
-  <desc id="desc">A clean blue research banner with an audio waveform and video frame motif.</desc>
-  <rect width="1200" height="230" rx="10" fill="#f4f8fb"/>
-  <path d="M0 190H1200" stroke="#dce6ed"/>
-  <g fill="#17649b" font-family="Arial, sans-serif">
-    <text x="56" y="58" font-size="13" font-weight="700" letter-spacing="3">ANXMUY · RESEARCH PROFILE</text>
-    <text x="56" y="118" font-size="43" font-weight="700">Research with curiosity.</text>
-    <text x="58" y="155" font-size="18" fill="#566672">Audio-Visual Intelligence · Xi'an Jiaotong University</text>
+  <desc id="desc">A paper-toned field with a delicate sound wave and video-frame motif.</desc>
+  <rect width="1600" height="500" fill="#e8ddd3"/>
+  <path d="M0 390C260 335 390 468 665 410s445-87 935-6v96H0z" fill="#d6cfd9" opacity=".58"/>
+  <g fill="none" stroke="#244b74" stroke-linecap="round" opacity=".78">
+    <path d="M975 248h60m20 0h16m18 0h4m18 0h28m18 0h7m18 0h47m18 0h5m18 0h31m18 0h6m18 0h44m18 0h5m18 0h24m18 0h6m18 0h52" stroke-width="3"/>
+    <rect x="1100" y="112" width="345" height="220" rx="3" stroke-width="1.5" opacity=".45"/>
+    <path d="M1123 136h40m-40 0v26m299-26h-40m40 0v26m-299 144h40m-40 0v-26m299 26h-40m40 0v-26" stroke-width="2" opacity=".7"/>
   </g>
-  <g transform="translate(950 55)" fill="none" stroke="#17649b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="5" y="3" width="146" height="105" rx="9" stroke="#c7d9e5" stroke-width="2"/>
-    <path d="M20 57h13l8-20 14 42 14-51 14 61 13-32 10 0"/>
-    <path d="M112 57h23" stroke="#7fa9c2"/>
-    <circle cx="132" cy="25" r="5" fill="#7fa9c2" stroke="none"/>
-  </g>
-  <g fill="#17649b">
-    <circle cx="1080" cy="180" r="4" opacity=".8"/><circle cx="1104" cy="180" r="4" opacity=".55"/><circle cx="1128" cy="180" r="4" opacity=".3"/>
-  </g>
+  <circle cx="1000" cy="248" r="5" fill="#8d7798"/>
+  <text x="132" y="162" fill="#244b74" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">AUDIO  /  VIDEO  /  MULTIMODAL</text>
+  <text x="126" y="254" fill="#302c2b" font-family="Georgia,serif" font-size="68">Research in</text>
+  <text x="126" y="334" fill="#302c2b" font-family="Georgia,serif" font-size="68" font-style="italic">audio-visual intelligence.</text>
+  <path d="M130 385h84" stroke="#244b74" stroke-width="4" stroke-linecap="round"/>
+  <text x="130" y="431" fill="#71635d" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">蒋梓轩  ·  ANDREW JIANG</text>
 </svg>
