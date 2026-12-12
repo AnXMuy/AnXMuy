@@ -13,14 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://andrewjiang.top">Academic Homepage</a> &nbsp;·&nbsp;
-  <a href="https://scholar.google.com/citations?user=q38x_T8AAAAJ">Google Scholar</a> &nbsp;·&nbsp;
-  <a href="mailto:zixuanjiang2006@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/AnXMuy?tab=repositories">Repositories</a>
-</p>
-
-<hr />
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnXMuy&amp;custom_title=Total+Stars+Earned&amp;show_icons=true&amp;hide=commits,contribs,prs,issues&amp;hide_rank=true&amp;bg_color=e8ddd3&amp;title_color=244b74&amp;text_color=302c2b&amp;icon_color=547b9d&amp;border_color=cbbdb1&amp;cache_seconds=86400" alt="Total Stars Earned" width="440" />
+  <a href="https://andrewjiang.top"><img src="https://img.shields.io/badge/Academic_Homepage-244b74?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Academic homepage" /></a>
+  <a href="https://scholar.google.com/citations?user=q38x_T8AAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-244b74?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar" /></a>
+  <a href="mailto:zixuanjiang2006@gmail.com"><img src="https://img.shields.io/badge/Email-244b74?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
